@@ -646,6 +646,7 @@ const App: React.FC = () => {
                 <p className="text-lg text-gray-400 mt-2">
                     Capture, analyze, and edit video frames with AI.
                 </p>
+                <p className="text-sm font-bold text-gray-500 mt-2 tracking-widest">thunyaluks</p>
             </header>
 
             <main className="bg-gray-800 rounded-xl shadow-2xl p-4 w-full max-w-[500px] box-content">
